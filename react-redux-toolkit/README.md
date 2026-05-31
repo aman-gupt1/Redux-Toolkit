@@ -1,16 +1,194 @@
-# React + Vite
+# Redux Toolkit Counter App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple and responsive Counter Application built with React, Redux Toolkit, React Redux, and Tailwind CSS.
 
-Currently, two official plugins are available:
+The primary purpose of this project was to learn Redux Toolkit fundamentals, understand the Redux state management workflow, and gain hands-on experience with global state management in React applications.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## 🚀 Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+* Increment Counter
+* Decrement Counter
+* Reset Counter
+* Increment Counter by Custom Value
+* Responsive UI with Tailwind CSS
+* Global State Management using Redux Toolkit
+* Clean and Modular Project Structure
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🎯 Project Focus
+
+This project was created as a learning project to understand how Redux Toolkit works in real-world React applications.
+
+### Key Learning Objectives
+
+* Setting up Redux Toolkit in a React project
+* Creating and configuring a Redux Store
+* Understanding `createSlice()`
+* Managing global application state
+* Dispatching actions using `useDispatch()`
+* Accessing state using `useSelector()`
+* Working with action payloads
+* Understanding Redux data flow
+* Organizing Redux files using feature-based architecture
+
+### Redux Flow Implemented
+
+```text
+User Interaction
+       ↓
+dispatch(action)
+       ↓
+Reducer (Slice)
+       ↓
+Redux Store Updates
+       ↓
+useSelector()
+       ↓
+Component Re-renders
+       ↓
+Updated UI
+```
+
+### What I Learned
+
+Through this project, I gained a practical understanding of Redux Toolkit and how it simplifies state management compared to traditional Redux.
+
+I learned how:
+
+* Actions trigger state updates
+* Reducers handle state changes
+* The Redux Store maintains application state
+* Components communicate with the store
+* Redux Toolkit reduces boilerplate code
+
+The main goal was not only to build a counter application but also to build a strong foundation for larger applications such as Todo Apps, E-commerce Platforms, Dashboards, and other React applications that require centralized state management.
+
+---
+
+## 🛠️ Tech Stack
+
+* React.js
+* Redux Toolkit
+* React Redux
+* Tailwind CSS
+* Vite
+
+---
+
+## 📂 Project Structure
+
+```text
+src/
+│
+├── app/
+│   └── store.js
+│
+├── features/
+│   └── counter/
+│       └── counterSlice.js
+│
+├── App.jsx
+├── main.jsx
+└── index.css
+```
+
+---
+
+## 📖 Redux Toolkit Concepts Used
+
+### configureStore()
+
+Used to create and configure the Redux Store.
+
+### createSlice()
+
+Used to create reducers and actions automatically.
+
+### useSelector()
+
+Used to access state from the Redux Store.
+
+### useDispatch()
+
+Used to dispatch actions to update the state.
+
+### Action Payloads
+
+Used to increment the counter by a custom amount entered by the user.
+
+---
+
+## ⚙️ Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/your-username/redux-toolkit-counter-app.git
+```
+
+Navigate to the project directory:
+
+```bash
+cd redux-toolkit-counter-app
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Run the development server:
+
+```bash
+npm run dev
+```
+
+---
+
+## 📸 Screenshot
+
+Add your project screenshot here.
+
+Example:
+
+```md
+![Redux Toolkit Counter App](./screenshots/app.png)
+```
+
+---
+
+## 🔥 Future Improvements
+
+* Async API Calls using `createAsyncThunk`
+* RTK Query Integration
+* Dark Mode Support
+* Redux DevTools Exploration
+* Local Storage Persistence
+* Multiple Redux Slices
+* Unit Testing
+
+---
+
+## 👨‍💻 Author
+
+**Aman Gupta**
+
+B.Tech Computer Science Engineering (2026)
+
+Aspiring Software Developer
+
+* Strong interest in Frontend Development
+* Learning React Ecosystem
+* Exploring Redux Toolkit and State Management
+
+---
+
+## ⭐ Support
+
+If you found this project helpful, consider giving it a star on GitHub.
+
+It motivates me to continue learning and building more projects.
