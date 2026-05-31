@@ -20,7 +20,7 @@ The primary purpose of this project was to learn Redux Toolkit fundamentals, und
 
 ## 🎯 Project Focus
 
-This project was created as a learning project to understand how Redux Toolkit works in real-world React applications.
+This project was primarily built to learn Redux Toolkit and understand its complete workflow in React applications.
 
 ### Key Learning Objectives
 
